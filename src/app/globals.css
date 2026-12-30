@@ -154,7 +154,7 @@ dd {
   text-decoration: none;
 }
 .logo {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 10px;
   font: 700 22px/1 var(--display);

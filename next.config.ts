@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  rewrites: async () => [{ source: "/favicon.ico", destination: "/icon" }],
+  rewrites: async () => [{ source: "/favicon.ico", destination: "/icon.png" }],
   headers: async () => [
     {
       source: "/:path*",
